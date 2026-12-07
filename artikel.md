@@ -223,6 +223,3 @@ Pemerintahan seharusnya menjadi alat untuk melayani rakyat, bukan menjadikan rak
 
 ---
 
-**KETERANGAN PENULISAN**
-
-Penanda HALAMAN 1 sampai HALAMAN 8 merupakan batas halaman yang harus dipertahankan saat dipindahkan ke Microsoft Word. Daftar pustaka dapat ditempatkan setelah halaman 8 apabila masih diperlukan halaman tambahan.
